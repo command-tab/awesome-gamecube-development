@@ -18,6 +18,7 @@ A curated list of Nintendo GameCube development resources including toolchains, 
 * [GameCube Homebrew](https://gchomebrew.com) - AJ ONeal's comprehensive and approachable homebrew overview
 * [GameCube Architecture](https://www.copetti.org/writings/consoles/gamecube/) - An overview of the console architecture
 * [GCForever Wiki](https://www.gc-forever.com/wiki/) - A wiki with hardware details and a number of how-to articles
+* [gamecube.guide](https://gamecube.guide) - A guide to running homebrew, a handbook on the hardware and on writing programs for it, and a 3D console to take apart in the browser
 
 ## Emulators
 
