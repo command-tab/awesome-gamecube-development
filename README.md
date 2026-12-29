@@ -36,6 +36,7 @@ A curated list of Nintendo GameCube development resources including toolchains, 
 * [objdiff](https://github.com/encounter/objdiff) - A local diffing tool for decompilation projects
 * [Swiss](https://github.com/emukidid/swiss-gc) - An all-in-one homebrew utility capable of launching homebrew from a variety of devices
 * [Porpoise](https://github.com/PorpoiseGC/framework) - A framework for making GameCube games in Rust, which updates the running game when you save (early preview)
+* [gcdev](https://github.com/PorpoiseGC/gcdev) - Builds a C homebrew program, plays it from a script in Dolphin, and records pictures, video and logs for testing (early preview)
 
 ## Reverse Engineering
 
