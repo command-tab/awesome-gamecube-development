@@ -35,6 +35,7 @@ A curated list of Nintendo GameCube development resources including toolchains, 
 * [dtk-template-build](https://github.com/encounter/dtk-template-build) - A build repository template for the aforementioned dtk-template
 * [objdiff](https://github.com/encounter/objdiff) - A local diffing tool for decompilation projects
 * [Swiss](https://github.com/emukidid/swiss-gc) - An all-in-one homebrew utility capable of launching homebrew from a variety of devices
+* [Porpoise](https://github.com/PorpoiseGC/framework) - A framework for making GameCube games in Rust, which updates the running game when you save (early preview)
 
 ## Reverse Engineering
 
