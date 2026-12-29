@@ -18,6 +18,7 @@ A curated list of Nintendo GameCube development resources including toolchains, 
 * [GameCube Homebrew](https://gchomebrew.com) - AJ ONeal's comprehensive and approachable homebrew overview
 * [GameCube Architecture](https://www.copetti.org/writings/consoles/gamecube/) - An overview of the console architecture
 * [GCForever Wiki](https://www.gc-forever.com/wiki/) - A wiki with hardware details and a number of how-to articles
+* [gamecube.guide](https://gamecube.guide) - A guide to running homebrew, a handbook on the hardware and on writing programs for it, and a 3D console to take apart in the browser
 
 ## Emulators
 
@@ -34,6 +35,8 @@ A curated list of Nintendo GameCube development resources including toolchains, 
 * [dtk-template-build](https://github.com/encounter/dtk-template-build) - A build repository template for the aforementioned dtk-template
 * [objdiff](https://github.com/encounter/objdiff) - A local diffing tool for decompilation projects
 * [Swiss](https://github.com/emukidid/swiss-gc) - An all-in-one homebrew utility capable of launching homebrew from a variety of devices
+* [Porpoise](https://github.com/PorpoiseGC/framework) - A framework for making GameCube games in Rust, which updates the running game when you save (early preview)
+* [gcdev](https://github.com/PorpoiseGC/gcdev) - Builds a C homebrew program, plays it from a script in Dolphin, and records pictures, video and logs for testing (early preview)
 
 ## Reverse Engineering
 
